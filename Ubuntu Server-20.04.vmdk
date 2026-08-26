@@ -1,0 +1,27 @@
+# Disk DescriptorFile
+version=1
+encoding="windows-1252"
+CID=788d48af
+parentCID=ffffffff
+createType="twoGbMaxExtentSparse"
+
+# Extent description
+RW 8323072 SPARSE "Ubuntu Server-20.04-s001.vmdk"
+RW 8323072 SPARSE "Ubuntu Server-20.04-s002.vmdk"
+RW 8323072 SPARSE "Ubuntu Server-20.04-s003.vmdk"
+RW 8323072 SPARSE "Ubuntu Server-20.04-s004.vmdk"
+RW 8323072 SPARSE "Ubuntu Server-20.04-s005.vmdk"
+RW 327680 SPARSE "Ubuntu Server-20.04-s006.vmdk"
+
+# The Disk Data Base 
+#DDB
+
+ddb.adapterType = "lsilogic"
+ddb.geometry.cylinders = "2610"
+ddb.geometry.heads = "255"
+ddb.geometry.sectors = "63"
+ddb.longContentID = "0f2b0aabc874d1b1435ada63788d48af"
+ddb.toolsInstallType = "4"
+ddb.toolsVersion = "11269"
+ddb.uuid = "60 00 C2 96 d3 47 2d 0f-2b 78 42 f7 db d0 b5 f9"
+ddb.virtualHWVersion = "16"
